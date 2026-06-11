@@ -1,0 +1,31 @@
+# UI Colors (extended)
+accent = "#807cda"
+cursor = "#EBECFD"
+
+# Primary colors
+foreground = "#EBECFD"
+background = "#05080A"
+
+# Selection colors
+selection_foreground = "#05080A"
+selection_background = "#EBECFD"
+
+# Normal colors (ANSI 0-7)
+color0 = "#05080A"
+color1 = "#f4349a"
+color2 = "#7bbc96"
+color3 = "#b88faa"
+color4 = "#807cda"
+color5 = "#E957E8"
+color6 = "#9BF1F2"
+color7 = "#EBECFD"
+
+# Bright colors (ANSI 8-15)
+color8 = "#313c44"
+color9 = "#fe86c6"
+color10 = "#b6ddc6"
+color11 = "#ddc6d5"
+color12 = "#c3c1f0"
+color13 = "#f7a4f7"
+color14 = "#ebfdfd"
+color15 = "#ffffff"
